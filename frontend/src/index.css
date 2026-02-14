@@ -1,0 +1,74 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --bg-primary: #0a0a0f;
+    --bg-surface: #13131a;
+    --bg-elevated: #1c1c26;
+    --border: #2a2a3a;
+    --accent: #6366f1;
+    --accent-hover: #4f46e5;
+    --text-primary: #f0f0ff;
+    --text-secondary: #8b8ba7;
+    --text-muted: #4a4a62;
+    --danger: #ef4444;
+    --success: #22c55e;
+  }
+
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-bg-primary text-text-primary font-sans;
+    margin: 0;
+    padding: 0;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-mono;
+  }
+}
+
+@layer utilities {
+  /* Animated gradient for auth page background */
+  @keyframes pulse-glow {
+    0%, 100% {
+      opacity: 0.1;
+      transform: translate(-50%, -50%) scale(1);
+    }
+    50% {
+      opacity: 0.15;
+      transform: translate(-50%, -50%) scale(1.1);
+    }
+  }
+
+  .animate-pulse {
+    animation: pulse-glow 4s ease-in-out infinite;
+  }
+
+  /* Smooth transitions */
+  * {
+    @apply transition-colors duration-200;
+  }
+
+  /* Custom scrollbar */
+  ::-webkit-scrollbar {
+    width: 8px;
+    height: 8px;
+  }
+
+  ::-webkit-scrollbar-track {
+    @apply bg-bg-primary;
+  }
+
+  ::-webkit-scrollbar-thumb {
+    @apply bg-border rounded-full;
+  }
+
+  ::-webkit-scrollbar-thumb:hover {
+    @apply bg-text-muted;
+  }
+}
