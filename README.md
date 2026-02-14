@@ -195,6 +195,3 @@ This project demonstrates:
 
 This is a college project. Feel free to use and modify as needed for educational purposes.
 
-## 🙏 Credits
-
-Built following a comprehensive technical PRD with security-first principles.
